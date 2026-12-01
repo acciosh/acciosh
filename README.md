@@ -1,7 +1,7 @@
 # Hi, I'm JJ 👋
 
-**Aspiring SOC Analyst (Tier 1)** · IT Associate · BSIT – Network Security, University of Makati
-📍 Philippines · 📧 jchua4569@gmail.com
+**Aspiring SOC Analyst (Tier 1)** · Junior System Engineer · BSIT – Network Security, University of Makati
+📍 Philippines ·
 
 I monitor, troubleshoot, and secure real systems every day as an IT Associate — managing Linux VPS servers, Google Workspace email security, and endpoint support. Now focused on moving into a **Security Operations Center** role: alert triage, log analysis, and incident response.
 
